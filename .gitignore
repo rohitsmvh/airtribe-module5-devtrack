@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+
+# Django local database & secrets
+db.sqlite3
+.env
